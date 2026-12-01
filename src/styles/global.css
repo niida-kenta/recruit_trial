@@ -95,10 +95,12 @@
 
 :root {
   scroll-behavior: smooth;
+  overflow-y: scroll;
   /* eslint-disable-next-line css/use-baseline */
   scrollbar-gutter: stable;
   &:has(button.menu[aria-expanded='true']) {
-    background-color: var(--dark-gray);
+    /* eslint-disable-next-line css/use-baseline */
+    scrollbar-color: transparent var(--dark-gray);
   }
 }
 
@@ -136,6 +138,7 @@ body {
   /* hamburger オープン時スクロールロック */
   &:has(.menu[aria-expanded='true']) {
     overflow: hidden;
+    height: 100dvh;
   }
 }
 

@@ -113,6 +113,9 @@ body:has(.menu[aria-expanded='true']) {
     max-width: 100%;
     display: grid;
     place-items: center;
+    .menu-wrapper {
+      margin-left: var(--scrollbar-width);
+    }
     .menu-header {
       margin-bottom: var(--space-md);
       .site-name {
