@@ -17,9 +17,11 @@
     display: none;
   }
   @media (min-width: theme(--breakpoint-lg)) {
-    display: block;
     width: 12.5rem;
     height: 3rem;
     font-size: 0.875rem;
+  }
+  @media (min-width: theme(--breakpoint-xl)) {
+    display: block;
   }
 }
