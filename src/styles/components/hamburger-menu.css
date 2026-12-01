@@ -135,7 +135,7 @@
         top: 0;
         right: 0.75rem;
         /* responsiveで見るとズレないが、scrollbar(15px)込みで見るとずれる */
-        /* right: calc(0.75rem + 15px); */
+        right: calc(0.75rem + var(--scrollbar-width));
         width: 6.25rem;
         height: 6.25rem;
         .menu-lines {

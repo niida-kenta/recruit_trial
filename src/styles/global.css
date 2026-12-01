@@ -66,6 +66,8 @@
     --space-13xl: 8.5rem; /* 136px */
     --space-14xl: 9.25rem; /* 148px */
 
+    --scrollbar-width: 0.9375rem; /* 15px */
+
     /* 2 col 外側用 */
     --outer-half: 0px;
 
