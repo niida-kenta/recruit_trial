@@ -1,7 +1,9 @@
 @reference "@/styles/global.css";
 
 header {
-  position: fixed;
+  position: absolute;
+  top: 0;
+  left: 0;
   z-index: var(--z-header);
   background-color: var(--white);
   color: var(--black);
@@ -79,8 +81,6 @@ body:has(.menu[aria-expanded='true']) header {
 
 @media (min-width: theme(--breakpoint-md)) {
   header {
-    /* backdrop-filter: blur(16px); */
-    /* background-color: rgb(from var(--black) r g b / 20%); */
     background-color: transparent;
     color: var(--white);
     height: 6.25rem;
