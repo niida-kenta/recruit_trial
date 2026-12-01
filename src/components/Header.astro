@@ -1,30 +1,21 @@
 ---
-import { businessHours, phoneNumber, siteName } from '@root/project.config';
+import { siteName } from '@root/project.config';
 import { Image } from 'astro:assets';
 
-import InquiryButton from '@/components/InquiryButton.astro';
 import mailIcon24 from '@/images/mail-icon-24.svg';
 import phoneIcon24 from '@/images/phone-icon-24.svg';
 import '@/styles/components/header.css';
+
+import ContactInfo from './ContactInfo.astro';
+import InquiryButton from './InquiryButton.astro';
 ---
 
 <header>
   <h1>{siteName}</h1>
   <div class="header-actions">
     <div class="pc-only-wrapper">
-      <div class="contact-info">
-        <div class="tel">
-          <span class="tel-text">TEL</span>
-          <address class="phone-number">{phoneNumber}</address>
-        </div>
-        <p class="business-hours">
-          <time datetime={businessHours.open}>{businessHours.open}</time>
-          ～
-          <time datetime={businessHours.close}>{businessHours.close}</time>
-          &nbsp;{businessHours.note}
-        </p>
-      </div>
-      <InquiryButton />
+      <ContactInfo label="TEL" />
+      <InquiryButton placement="header" />
     </div>
     <div class="sp-only-wrapper">
       <Image

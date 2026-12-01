@@ -1,5 +1,13 @@
 ---
 import '@/styles/components/inquiry-button.css';
+
+interface Props {
+  placement?: 'header';
+}
+
+const { placement } = Astro.props;
 ---
 
-<button class="inquiry-button">お問い合わせ</button>
+<button class:list={['inquiry-button', placement && `inquiry-button--${placement}`]}>
+  お問い合わせ
+</button>

@@ -47,6 +47,8 @@ header {
 
 @media (min-width: theme(--breakpoint-md)) {
   header {
+    /* backdrop-filter: blur(16px); */
+    /* background-color: rgb(from var(--black) r g b / 20%); */
     background-color: transparent;
     color: var(--white);
     height: 6.25rem;

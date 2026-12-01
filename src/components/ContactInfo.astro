@@ -1,9 +1,24 @@
 ---
 import { businessHours, phoneNumber } from '@root/project.config';
+
+interface Props {
+  label?: string;
+}
+
+const { label } = Astro.props;
 ---
 
 <div class="contact-info">
-  <address class="phone-number">{phoneNumber}</address>
+  {
+    label ? (
+      <div class="tel">
+        <span class="tel-text">{label}</span>
+        <address class="phone-number">{phoneNumber}</address>
+      </div>
+    ) : (
+      <address class="phone-number">{phoneNumber}</address>
+    )
+  }
   <p class="business-hours">
     <time datetime={businessHours.open}>{businessHours.open}</time>
     ～
