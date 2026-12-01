@@ -7,7 +7,7 @@
 @theme {
   --breakpoint-sm: 480px; /* sp */
   --breakpoint-md: 768px; /* pc(iPad mini 縦)  */
-  --breakpoint-lg: 1024px; /* pc(iPad mini 横, iPad Pro 縦 1032) */
+  --breakpoint-lg: 1024px; /* pc(iPad mini 横, iPad Pro 縦 1032), laptop */
   --breakpoint-xl: 1280px; /* pc */
   --breakpoint-2xl: 1440px; /* pc */
   --breakpoint-3xl: 1920px; /* pc */

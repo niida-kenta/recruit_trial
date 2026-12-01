@@ -11,11 +11,13 @@
 
 .inquiry-button--header {
   @media (min-width: theme(--breakpoint-md)) {
-    width: 10rem;
+    /* width: 10rem;
     height: 2.5rem;
-    font-size: var(--font-size-xs);
+    font-size: var(--font-size-xs); */
+    display: none;
   }
   @media (min-width: theme(--breakpoint-lg)) {
+    display: block;
     width: 12.5rem;
     height: 3rem;
     font-size: 0.875rem;
