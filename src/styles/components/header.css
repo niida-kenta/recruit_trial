@@ -2,7 +2,7 @@
 
 header {
   position: fixed;
-  z-index: 99;
+  z-index: var(--z-header);
   background-color: var(--white);
   color: var(--black);
   width: 100%;
@@ -11,6 +11,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding-left: 1rem;
+  transition: background-color 0.3s ease;
   .header-actions {
     display: flex;
     align-items: center;
@@ -39,9 +40,43 @@ header {
         .line {
           height: 1px;
           background-color: var(--white);
+          transition: transform 0.3s ease;
+        }
+      }
+      &[aria-expanded='true'] {
+        .menu-lines {
+          .line {
+            &:first-child {
+              transform: translateY(3.5px) rotate(45deg);
+            }
+            &:last-child {
+              transform: translateY(-3.5px) rotate(-45deg);
+            }
+          }
         }
       }
     }
+  }
+}
+
+body:has(.menu[aria-expanded='true']) header {
+  background-color: transparent;
+  h1,
+  .pc-only-wrapper,
+  .sp-only-wrapper {
+    visibility: hidden;
+  }
+  .menu {
+    margin-right: var(--scrollbar-width);
+    .menu-text {
+      display: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu .line {
+    transition: none;
   }
 }
 
@@ -57,7 +92,6 @@ header {
       .contact-info {
         display: none;
       }
-
       .menu {
         background-color: transparent;
         width: 6.25rem;

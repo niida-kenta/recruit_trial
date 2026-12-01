@@ -68,6 +68,10 @@
 
     --scrollbar-width: 0.9375rem; /* 15px */
 
+    /* z-index */
+    --z-menu: 9;
+    --z-header: 99;
+
     /* 2 col 外側用 */
     --outer-half: 0px;
 
@@ -126,7 +130,7 @@ body {
     letter-spacing: 10%;
   }
   /* hamburger オープン時スクロールロック */
-  &:has(dialog[open]) {
+  &:has(.menu[aria-expanded='true']) {
     overflow: hidden;
   }
 }
