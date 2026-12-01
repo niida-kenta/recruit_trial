@@ -66,11 +66,8 @@ body:has(.menu[aria-expanded='true']) header {
   .sp-only-wrapper {
     visibility: hidden;
   }
-  .menu {
-    margin-right: var(--scrollbar-width);
-    .menu-text {
-      display: none;
-    }
+  .menu-text {
+    display: none;
   }
 }
 

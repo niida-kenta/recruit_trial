@@ -95,7 +95,11 @@
 
 :root {
   scroll-behavior: smooth;
-  /* scrollbar-gutter: stable; */
+  /* eslint-disable-next-line css/use-baseline */
+  scrollbar-gutter: stable;
+  &:has(button.menu[aria-expanded='true']) {
+    background-color: var(--dark-gray);
+  }
 }
 
 body {
