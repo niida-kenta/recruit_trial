@@ -1,8 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 
-import '@/components/MyCustomImageComponent.astro';
-import MyCustomImageComponent from '@/components/MyCustomImageComponent.astro';
+import '@/components/CustomImage.astro';
+import CustomImage from '@/components/CustomImage.astro';
 import graphPc from '@/images/graph-pc.svg';
 import graphSp from '@/images/graph-sp.svg';
 import interiorPc from '@/images/interior-pc.jpg';
@@ -49,7 +49,7 @@ import '@/styles/components/about.css';
       <h3>ANIMAL LIBERATION ORCHESTRA</h3>
     </div>
   </div>
-  <MyCustomImageComponent
+  <CustomImage
     alt="interior image"
     breakpoint={480}
     className="interior"

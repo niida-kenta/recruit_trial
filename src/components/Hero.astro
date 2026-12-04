@@ -2,7 +2,7 @@
 import { siteName } from '@root/project.config';
 import { Image } from 'astro:assets';
 
-import MyCustomImageComponent from '@/components/MyCustomImageComponent.astro';
+import CustomImage from '@/components/CustomImage.astro';
 import aloPc from '@/images/alo-pc.svg';
 import aloSp from '@/images/alo-sp.svg';
 import kvPc from '@/images/kv-pc.jpg';
@@ -11,7 +11,7 @@ import '@/styles/components/hero.css';
 ---
 
 <div id="hero">
-  <MyCustomImageComponent
+  <CustomImage
     alt="hero image"
     className="hero-image"
     desktopImgUrl={kvPc}
