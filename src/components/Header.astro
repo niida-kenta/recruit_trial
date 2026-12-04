@@ -1,8 +1,8 @@
 ---
 import { siteName } from '@root/project.config';
 
-import mailIcon24 from '@/images/mail-icon-24.svg';
-import phoneIcon24 from '@/images/phone-icon-24.svg';
+import mailIcon from '@/images/mail-icon.svg';
+import phoneIcon from '@/images/phone-icon.svg';
 import '@/styles/components/header.css';
 
 import ContactInfo from './ContactInfo.astro';
@@ -20,13 +20,11 @@ import InquiryButton from './InquiryButton.astro';
     <div class="sp-only-wrapper">
       <CustomImage
         alt="phone icon"
-        desktopImgUrl={phoneIcon24}
-        mobileImgUrl={phoneIcon24}
+        mobileImgUrl={phoneIcon}
       />
       <CustomImage
         alt="mail icon"
-        desktopImgUrl={mailIcon24}
-        mobileImgUrl={mailIcon24}
+        mobileImgUrl={mailIcon}
       />
     </div>
     <button

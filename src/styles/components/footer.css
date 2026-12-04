@@ -24,9 +24,6 @@ footer {
       align-items: center;
       gap: 1rem;
       margin-bottom: 2.5rem;
-      img {
-        width: 52px;
-      }
       .contact-info {
         .phone-number {
           margin-bottom: 0.25rem;

@@ -1,8 +1,8 @@
 ---
 import { siteName } from '@root/project.config';
 
-import mailIconCircle52 from '@/images/mail-icon-circle-52.svg';
-import phoneIconCircle60 from '@/images/phone-icon-circle-60.svg';
+import mailIconCircle from '@/images/mail-icon-circle.svg';
+import phoneIconCircle from '@/images/phone-icon-circle.svg';
 import '@/styles/components/hamburger-menu.css';
 
 import ContactInfo from './ContactInfo.astro';
@@ -33,8 +33,10 @@ import InquiryButton from './InquiryButton.astro';
         <div class="flex-wrapper">
           <CustomImage
             alt="mail icon"
-            desktopImgUrl={mailIconCircle52}
-            mobileImgUrl={mailIconCircle52}
+            desktopImgUrl={mailIconCircle}
+            desktopWidth={52}
+            mobileImgUrl={mailIconCircle}
+            mobileWidth={36}
           />
           <p class="inquiry-label">メールでのお問い合わせ</p>
         </div>
@@ -44,8 +46,10 @@ import InquiryButton from './InquiryButton.astro';
         <div class="flex-wrapper">
           <CustomImage
             alt="phone icon"
-            desktopImgUrl={phoneIconCircle60}
-            mobileImgUrl={phoneIconCircle60}
+            desktopImgUrl={phoneIconCircle}
+            desktopWidth={52}
+            mobileImgUrl={phoneIconCircle}
+            mobileWidth={36}
           />
           <p class="inquiry-label">お電話でのお問い合わせ</p>
         </div>

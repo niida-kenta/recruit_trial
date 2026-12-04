@@ -7,7 +7,7 @@ interface Props {
   alt: string;
   mobileImgUrl: ImageMetadata;
   mobileWidth?: number;
-  desktopImgUrl: ImageMetadata;
+  desktopImgUrl?: ImageMetadata;
   desktopWidth?: number;
   className?: string;
   breakpoint?: number;
@@ -17,7 +17,7 @@ const {
   alt,
   mobileImgUrl,
   mobileWidth,
-  desktopImgUrl,
+  desktopImgUrl = mobileImgUrl,
   desktopWidth,
   className,
   breakpoint = 768,

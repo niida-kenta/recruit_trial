@@ -1,6 +1,6 @@
 ---
 import chevronUp from '@/images/chevron-up.svg';
-import phoneIconCircle60 from '@/images/phone-icon-circle-60.svg';
+import phoneIconCircle from '@/images/phone-icon-circle.svg';
 import '@/styles/components/footer.css';
 
 import ContactInfo from './ContactInfo.astro';
@@ -13,8 +13,10 @@ import CustomImage from './CustomImage.astro';
     <div class="tel">
       <CustomImage
         alt="phone icon"
-        desktopImgUrl={phoneIconCircle60}
-        mobileImgUrl={phoneIconCircle60}
+        desktopImgUrl={phoneIconCircle}
+        desktopWidth={60}
+        mobileImgUrl={phoneIconCircle}
+        mobileWidth={52}
       />
       <ContactInfo />
     </div>
@@ -24,7 +26,6 @@ import CustomImage from './CustomImage.astro';
     >
       <CustomImage
         alt="chevron up"
-        desktopImgUrl={chevronUp}
         mobileImgUrl={chevronUp}
       />
       <span>PAGE TOP</span>
