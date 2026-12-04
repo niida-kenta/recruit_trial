@@ -10,6 +10,37 @@ import product4Sp from '@/images/product-4-sp.jpg';
 import '@/styles/components/product.css';
 
 import CustomImage from './CustomImage.astro';
+
+const products = [
+  {
+    sp: product1Sp,
+    pc: product1Pc,
+    alt: '大きな角窓のある白い外壁と、木張りの棟を組み合わせた住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product2Sp,
+    pc: product2Pc,
+    alt: '木張りの上階とコンクリートのガレージがある、明かりの灯る住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product3Sp,
+    pc: product3Pc,
+    alt: '夕暮れの木立に囲まれ、窓と庭の照明が灯る木造風の住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product4Sp,
+    pc: product4Pc,
+    alt: '海の近くに建つ、平らな大屋根とガレージのある住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+];
 ---
 
 <section id="product">
@@ -24,57 +55,20 @@ import CustomImage from './CustomImage.astro';
     </div>
   </div>
   <div class="product-list">
-    <div class="product-card">
-      <CustomImage
-        alt="product image"
-        desktopImgUrl={product1Pc}
-        desktopWidth={1140}
-        mobileImgUrl={product1Sp}
-        mobileWidth={570}
-      />
-      <p class="name">ダミーダミーダミー</p>
-      <p class="desc">
-        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
-      </p>
-    </div>
-    <div class="product-card">
-      <CustomImage
-        alt="product image"
-        desktopImgUrl={product2Pc}
-        desktopWidth={1140}
-        mobileImgUrl={product2Sp}
-        mobileWidth={570}
-      />
-      <p class="name">ダミーダミーダミー</p>
-      <p class="desc">
-        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
-      </p>
-    </div>
-    <div class="product-card">
-      <CustomImage
-        alt="product image"
-        desktopImgUrl={product3Pc}
-        desktopWidth={1140}
-        mobileImgUrl={product3Sp}
-        mobileWidth={570}
-      />
-      <p class="name">ダミーダミーダミー</p>
-      <p class="desc">
-        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
-      </p>
-    </div>
-    <div class="product-card">
-      <CustomImage
-        alt="product image"
-        desktopImgUrl={product4Pc}
-        desktopWidth={1140}
-        mobileImgUrl={product4Sp}
-        mobileWidth={570}
-      />
-      <p class="name">ダミーダミーダミー</p>
-      <p class="desc">
-        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
-      </p>
-    </div>
+    {
+      products.map((product) => {
+        <div class="product-card">
+          <CustomImage
+            alt={product.alt}
+            desktopImgUrl={product.pc}
+            desktopWidth={1140}
+            mobileImgUrl={product.sp}
+            mobileWidth={570}
+          />
+          <p class="name">{product.name}</p>
+          <p class="desc">{product.desc}</p>
+        </div>;
+      })
+    }
   </div>
 </section>
