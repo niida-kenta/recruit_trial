@@ -1,13 +1,13 @@
 ---
 import { siteName } from '@root/project.config';
-import { Image } from 'astro:assets';
 
-import CustomImage from '@/components/CustomImage.astro';
 import aloPc from '@/images/alo-pc.svg';
 import aloSp from '@/images/alo-sp.svg';
 import kvPc from '@/images/kv-pc.jpg';
 import kvSp from '@/images/kv-sp.jpg';
 import '@/styles/components/hero.css';
+
+import CustomImage from './CustomImage.astro';
 ---
 
 <div id="hero">
@@ -21,15 +21,11 @@ import '@/styles/components/hero.css';
   />
   <div class="alo">
     <p class="pc-only site-name">{siteName}</p>
-    <Image
+    <CustomImage
       alt="ALO graphic svg"
-      class="alo-graphic sp-only"
-      src={aloSp}
-    />
-    <Image
-      alt="ALO graphic svg"
-      class="alo-graphic pc-only"
-      src={aloPc}
+      className="alo-graphic"
+      desktopImgUrl={aloPc}
+      mobileImgUrl={aloSp}
     />
     <div class="text-wrapper text-wrapper--dark_gray">
       <p class="lead">この文章はダミーです。</p>

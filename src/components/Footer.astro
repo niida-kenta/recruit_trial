@@ -1,19 +1,20 @@
 ---
-import { Image } from 'astro:assets';
-
-import ContactInfo from '@/components/ContactInfo.astro';
 import chevronUp from '@/images/chevron-up.svg';
 import phoneIconCircle60 from '@/images/phone-icon-circle-60.svg';
 import '@/styles/components/footer.css';
+
+import ContactInfo from './ContactInfo.astro';
+import CustomImage from './CustomImage.astro';
 ---
 
 <footer>
   <div class="inquiry">
     <p class="inquiry-text">お電話でのお問い合わせはこちら</p>
     <div class="tel">
-      <Image
+      <CustomImage
         alt="phone icon"
-        src={phoneIconCircle60}
+        desktopImgUrl={phoneIconCircle60}
+        mobileImgUrl={phoneIconCircle60}
       />
       <ContactInfo />
     </div>
@@ -21,9 +22,10 @@ import '@/styles/components/footer.css';
       class="link-to-page-top"
       href="#"
     >
-      <Image
+      <CustomImage
         alt="chevron up"
-        src={chevronUp}
+        desktopImgUrl={chevronUp}
+        mobileImgUrl={chevronUp}
       />
       <span>PAGE TOP</span>
     </a>

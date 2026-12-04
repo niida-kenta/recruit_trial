@@ -1,6 +1,4 @@
 ---
-import { Image } from 'astro:assets';
-
 import product1Pc from '@/images/product-1-pc.jpg';
 import product1Sp from '@/images/product-1-sp.jpg';
 import product2Pc from '@/images/product-2-pc.jpg';
@@ -10,6 +8,8 @@ import product3Sp from '@/images/product-3-sp.jpg';
 import product4Pc from '@/images/product-4-pc.jpg';
 import product4Sp from '@/images/product-4-sp.jpg';
 import '@/styles/components/product.css';
+
+import CustomImage from './CustomImage.astro';
 ---
 
 <section id="product">
@@ -25,19 +25,12 @@ import '@/styles/components/product.css';
   </div>
   <div class="product-list">
     <div class="product-card">
-      <Image
+      <CustomImage
         alt="product image"
-        class="sp-only"
-        sizes="335px"
-        src={product1Sp}
-        widths={[335, 570]}
-      />
-      <Image
-        alt="product image"
-        class="pc-only"
-        sizes="570px"
-        src={product1Pc}
-        widths={[570, 1140]}
+        desktopImgUrl={product1Pc}
+        desktopWidth={1140}
+        mobileImgUrl={product1Sp}
+        mobileWidth={570}
       />
       <p class="name">ダミーダミーダミー</p>
       <p class="desc">
@@ -45,19 +38,12 @@ import '@/styles/components/product.css';
       </p>
     </div>
     <div class="product-card">
-      <Image
+      <CustomImage
         alt="product image"
-        class="sp-only"
-        sizes="335px"
-        src={product2Sp}
-        widths={[335, 570]}
-      />
-      <Image
-        alt="product image"
-        class="pc-only"
-        sizes="570px"
-        src={product2Pc}
-        widths={[570, 1140]}
+        desktopImgUrl={product2Pc}
+        desktopWidth={1140}
+        mobileImgUrl={product2Sp}
+        mobileWidth={570}
       />
       <p class="name">ダミーダミーダミー</p>
       <p class="desc">
@@ -65,19 +51,12 @@ import '@/styles/components/product.css';
       </p>
     </div>
     <div class="product-card">
-      <Image
+      <CustomImage
         alt="product image"
-        class="sp-only"
-        sizes="335px"
-        src={product3Sp}
-        widths={[335, 570]}
-      />
-      <Image
-        alt="product image"
-        class="pc-only"
-        sizes="570px"
-        src={product3Pc}
-        widths={[570, 1140]}
+        desktopImgUrl={product3Pc}
+        desktopWidth={1140}
+        mobileImgUrl={product3Sp}
+        mobileWidth={570}
       />
       <p class="name">ダミーダミーダミー</p>
       <p class="desc">
@@ -85,19 +64,12 @@ import '@/styles/components/product.css';
       </p>
     </div>
     <div class="product-card">
-      <Image
+      <CustomImage
         alt="product image"
-        class="sp-only"
-        sizes="335px"
-        src={product4Sp}
-        widths={[335, 570]}
-      />
-      <Image
-        alt="product image"
-        class="pc-only"
-        sizes="570px"
-        src={product4Pc}
-        widths={[570, 1140]}
+        desktopImgUrl={product4Pc}
+        desktopWidth={1140}
+        mobileImgUrl={product4Sp}
+        mobileWidth={570}
       />
       <p class="name">ダミーダミーダミー</p>
       <p class="desc">

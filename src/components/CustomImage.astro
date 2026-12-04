@@ -4,42 +4,46 @@ import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
 
 interface Props {
-  mobileImgUrl: ImageMetadata | string;
-  desktopImgUrl: ImageMetadata | string;
-  mobileWidth: number;
-  desktopWidth: number;
   alt: string;
+  mobileImgUrl: ImageMetadata;
+  mobileWidth?: number;
+  desktopImgUrl: ImageMetadata;
+  desktopWidth?: number;
   className?: string;
   breakpoint?: number;
 }
 
 const {
-  mobileImgUrl,
-  desktopImgUrl,
-  mobileWidth,
-  desktopWidth,
   alt,
+  mobileImgUrl,
+  mobileWidth,
+  desktopImgUrl,
+  desktopWidth,
   className,
   breakpoint = 768,
 } = Astro.props;
 
+const imgFormat = (img: ImageMetadata) => (img.format === 'svg' ? 'svg' : 'webp');
+
 const mobileImg = await getImage({
   src: mobileImgUrl,
-  format: 'webp',
+  format: imgFormat(mobileImgUrl),
   width: mobileWidth,
 });
 
 const desktopImg = await getImage({
   src: desktopImgUrl,
-  format: 'webp',
+  format: imgFormat(desktopImgUrl),
   width: desktopWidth,
 });
 ---
 
 <picture>
   <source
+    height={desktopImg.attributes.height}
     media={`(min-width: ${breakpoint}px)`}
     srcset={desktopImg.src}
+    width={desktopImg.attributes.width}
   />
   <img
     alt={alt}

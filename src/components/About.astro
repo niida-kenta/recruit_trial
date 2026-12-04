@@ -1,8 +1,4 @@
 ---
-import { Image } from 'astro:assets';
-
-import '@/components/CustomImage.astro';
-import CustomImage from '@/components/CustomImage.astro';
 import graphPc from '@/images/graph-pc.svg';
 import graphSp from '@/images/graph-sp.svg';
 import interiorPc from '@/images/interior-pc.jpg';
@@ -10,6 +6,8 @@ import interiorSp from '@/images/interior-sp.jpg';
 import stuckPc from '@/images/stuck-pc.svg';
 import stuckSp from '@/images/stuck-sp.svg';
 import '@/styles/components/about.css';
+
+import CustomImage from './CustomImage.astro';
 ---
 
 <section id="about">
@@ -34,15 +32,10 @@ import '@/styles/components/about.css';
     </p>
   </div>
   <div class="stuck">
-    <Image
+    <CustomImage
       alt="ALO stuck svg"
-      class="sp-only"
-      src={stuckSp}
-    />
-    <Image
-      alt="ALO stuck svg"
-      class="pc-only"
-      src={stuckPc}
+      desktopImgUrl={stuckPc}
+      mobileImgUrl={stuckSp}
     />
     <div class="stuck-text-wrapper">
       <h2>ALO</h2>
@@ -60,15 +53,10 @@ import '@/styles/components/about.css';
   />
   <div class="completions">
     <div class="graph">
-      <Image
+      <CustomImage
         alt="graph of number of completions"
-        class="sp-only"
-        src={graphSp}
-      />
-      <Image
-        alt="graph of number of completions"
-        class="pc-only"
-        src={graphPc}
+        desktopImgUrl={graphPc}
+        mobileImgUrl={graphSp}
       />
     </div>
     <div class="text-wrapper text-wrapper--white text-wrapper--graph">

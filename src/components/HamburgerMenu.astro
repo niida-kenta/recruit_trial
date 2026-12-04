@@ -1,12 +1,13 @@
 ---
 import { siteName } from '@root/project.config';
-import { Image } from 'astro:assets';
 
-import ContactInfo from '@/components/ContactInfo.astro';
-import InquiryButton from '@/components/InquiryButton.astro';
 import mailIconCircle52 from '@/images/mail-icon-circle-52.svg';
 import phoneIconCircle60 from '@/images/phone-icon-circle-60.svg';
 import '@/styles/components/hamburger-menu.css';
+
+import ContactInfo from './ContactInfo.astro';
+import CustomImage from './CustomImage.astro';
+import InquiryButton from './InquiryButton.astro';
 ---
 
 <nav
@@ -30,9 +31,10 @@ import '@/styles/components/hamburger-menu.css';
       </nav>
       <div class="mail-wrapper">
         <div class="flex-wrapper">
-          <Image
+          <CustomImage
             alt="mail icon"
-            src={mailIconCircle52}
+            desktopImgUrl={mailIconCircle52}
+            mobileImgUrl={mailIconCircle52}
           />
           <p class="inquiry-label">メールでのお問い合わせ</p>
         </div>
@@ -40,9 +42,10 @@ import '@/styles/components/hamburger-menu.css';
       </div>
       <div class="tel-wrapper">
         <div class="flex-wrapper">
-          <Image
+          <CustomImage
             alt="phone icon"
-            src={phoneIconCircle60}
+            desktopImgUrl={phoneIconCircle60}
+            mobileImgUrl={phoneIconCircle60}
           />
           <p class="inquiry-label">お電話でのお問い合わせ</p>
         </div>

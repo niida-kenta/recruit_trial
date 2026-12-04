@@ -1,12 +1,12 @@
 ---
 import { siteName } from '@root/project.config';
-import { Image } from 'astro:assets';
 
 import mailIcon24 from '@/images/mail-icon-24.svg';
 import phoneIcon24 from '@/images/phone-icon-24.svg';
 import '@/styles/components/header.css';
 
 import ContactInfo from './ContactInfo.astro';
+import CustomImage from './CustomImage.astro';
 import InquiryButton from './InquiryButton.astro';
 ---
 
@@ -18,13 +18,15 @@ import InquiryButton from './InquiryButton.astro';
       <InquiryButton placement="header" />
     </div>
     <div class="sp-only-wrapper">
-      <Image
+      <CustomImage
         alt="phone icon"
-        src={phoneIcon24}
+        desktopImgUrl={phoneIcon24}
+        mobileImgUrl={phoneIcon24}
       />
-      <Image
+      <CustomImage
         alt="mail icon"
-        src={mailIcon24}
+        desktopImgUrl={mailIcon24}
+        mobileImgUrl={mailIcon24}
       />
     </div>
     <button
