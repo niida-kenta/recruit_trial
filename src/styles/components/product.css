@@ -26,6 +26,7 @@
   }
   .product-list {
     display: grid;
+    place-items: center;
     gap: 2.5rem;
     padding: 0 1.25rem 4rem;
     margin-top: calc(-1 * (var(--product-padding-bottom) - 2.5rem));
