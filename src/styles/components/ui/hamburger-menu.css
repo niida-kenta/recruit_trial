@@ -81,11 +81,9 @@
   }
 }
 
-body:has(.menu[aria-expanded='true']) {
-  .hamburger-menu {
-    transform: none;
-    visibility: visible;
-  }
+body:has(.menu[aria-expanded='true']) .hamburger-menu {
+  transform: none;
+  visibility: visible;
 }
 
 @media (prefers-reduced-motion: reduce) {
