@@ -50,6 +50,10 @@
         display: flex;
         align-items: center;
         gap: 1.25rem;
+        .inquiry-label {
+          font-weight: 700;
+          line-height: 1.5;
+        }
       }
       .inquiry-button {
         width: 100%;
@@ -68,21 +72,9 @@
         display: flex;
         align-items: center;
         gap: 1.25rem;
-      }
-      .contact-info {
-        .phone-number {
-          font-family: var(--font-lato);
-          font-size: 2.25rem;
-          font-weight: 300;
-          line-height: 1;
-          letter-spacing: 2%;
-          margin-bottom: 0.25rem;
-        }
-        .business-hours {
-          font-size: var(--font-size-xs);
-          line-height: 1;
-          letter-spacing: 2.5%;
-          text-align: center;
+        .inquiry-label {
+          font-weight: 700;
+          line-height: 1.5;
         }
       }
     }
@@ -160,13 +152,6 @@ body:has(.menu[aria-expanded='true']) {
         .flex-wrapper {
           gap: var(--space-xl);
         }
-        .contact-info {
-          margin-left: calc(52px + var(--space-xl)); /* img size + gap */
-          .business-hours {
-            font-size: var(--font-size-xs);
-            text-align: start;
-          }
-        }
       }
     }
   }
@@ -202,9 +187,6 @@ body:has(.menu[aria-expanded='true']) {
         .flex-wrapper {
           gap: var(--space-xxl);
         }
-        .contact-info {
-          margin-left: calc(52px + var(--space-xxl));
-        }
       }
     }
   }
@@ -239,9 +221,6 @@ body:has(.menu[aria-expanded='true']) {
         .flex-wrapper {
           gap: var(--space-3xl);
         }
-        .contact-info {
-          margin-left: calc(52px + var(--space-3xl));
-        }
       }
     }
   }
@@ -274,12 +253,6 @@ body:has(.menu[aria-expanded='true']) {
         padding: 0 var(--space-11xl) var(--space-6xl) 0;
         .flex-wrapper {
           gap: var(--space-4xl);
-        }
-        .contact-info {
-          margin-left: calc(52px + var(--space-4xl));
-          .business-hours {
-            font-size: 0.8125rem;
-          }
         }
       }
     }

@@ -1,0 +1,107 @@
+@reference "@/styles/global.css";
+
+.contact-info {
+  .phone-number {
+    font-family: var(--font-lato);
+  }
+  .business-hours {
+    font-family: var(--font-noto-sans-jp);
+    line-height: 1;
+  }
+}
+
+.contact-info--hamburger {
+  .phone-number {
+    font-size: var(--font-size-3xl);
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: 2%;
+    margin-bottom: var(--space-xxs);
+  }
+  .business-hours {
+    font-size: var(--font-size-xs);
+    letter-spacing: 2.5%;
+    text-align: center;
+  }
+
+  @media (min-width: theme(--breakpoint-md)) {
+    margin-left: calc(52px + var(--space-xl)); /* img size + gap */
+    .business-hours {
+      font-size: 0.8125rem;
+      text-align: start;
+    }
+  }
+
+  @media (min-width: theme(--breakpoint-lg)) {
+    margin-left: calc(52px + var(--space-xxl));
+  }
+
+  @media (min-width: theme(--breakpoint-xl)) {
+    margin-left: calc(52px + var(--space-3xl));
+  }
+  @media (min-width: theme(--breakpoint-2xl)) {
+    margin-left: calc(52px + var(--space-4xl));
+  }
+}
+
+.contact-info--footer {
+  .phone-number {
+    font-size: var(--font-size-xl);
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: 2%;
+    margin-bottom: var(--space-xxs);
+  }
+  .business-hours {
+    font-size: var(--font-size-xxs);
+  }
+
+  @media (min-width: theme(--breakpoint-md)) {
+    .phone-number {
+      font-size: var(--font-size-xxl);
+    }
+    .business-hours {
+      font-size: var(--font-size-xs);
+    }
+  }
+
+  @media (min-width: theme(--breakpoint-xl)) {
+    .phone-number {
+      font-size: var(--font-size-3xl);
+    }
+  }
+
+  @media (min-width: theme(--breakpoint-2xl)) {
+    .business-hours {
+      font-size: 0.8125rem;
+    }
+  }
+}
+
+.contact-info--header {
+  @media (min-width: theme(--breakpoint-md)) {
+    display: none;
+  }
+
+  @media (min-width: theme(--breakpoint-xl)) {
+    display: block;
+    font-weight: 500;
+    line-height: 1.25;
+    .tel {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      .tel-text {
+        font-size: 0.8125rem;
+      }
+      .phone-number {
+        font-size: var(--font-size-xl);
+        font-weight: 500;
+        letter-spacing: 1.25%;
+      }
+    }
+    .business-hours {
+      font-size: 0.6875rem;
+    }
+  }
+}

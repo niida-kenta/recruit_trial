@@ -86,9 +86,6 @@ body:has(.menu[aria-expanded='true']) header {
     height: 6.25rem;
     padding: 0 var(--space-xxs) 0 var(--space-xl);
     .header-actions {
-      .contact-info {
-        display: none;
-      }
       .menu {
         background-color: transparent;
         width: 6.25rem;
@@ -107,38 +104,12 @@ body:has(.menu[aria-expanded='true']) header {
 @media (min-width: theme(--breakpoint-lg)) {
   header {
     padding: 0 var(--space-xs) 0 var(--space-xxl);
-    .header-actions {
-      .contact-info {
-        .tel {
-          display: flex;
-          align-items: center;
-          gap: var(--space-xxs);
-          .tel-text {
-            font-size: 0.8125rem;
-          }
-          .phone-number {
-            font-size: 1.5rem;
-          }
-        }
-        .business-hours {
-          font-size: 0.6875rem;
-        }
-      }
-    }
   }
 }
 
 @media (min-width: theme(--breakpoint-xl)) {
   header {
     padding: 0 var(--space-sm) 0 var(--space-3xl);
-    .header-actions {
-      .contact-info {
-        display: block;
-        .tel {
-          gap: var(--space-xs);
-        }
-      }
-    }
   }
 }
 

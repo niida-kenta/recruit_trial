@@ -24,21 +24,6 @@ footer {
       align-items: center;
       gap: 1rem;
       margin-bottom: 2.5rem;
-      .contact-info {
-        .phone-number {
-          margin-bottom: 0.25rem;
-          font-size: var(--font-size-xl);
-          font-weight: 300;
-          line-height: 1;
-          letter-spacing: 2%;
-        }
-        .business-hours {
-          font-family: var(--font-noto-sans-jp);
-          font-size: var(--font-size-xxs);
-          line-height: 1;
-          letter-spacing: 2.5%;
-        }
-      }
     }
     .link-to-page-top {
       font-size: var(--font-size-sm);
@@ -84,14 +69,6 @@ footer {
         img {
           width: auto;
         }
-        .contact-info {
-          .phone-number {
-            font-size: var(--font-size-xxl);
-          }
-          .business-hours {
-            font-size: var(--font-size-xs);
-          }
-        }
       }
     }
     .navigation {
@@ -134,11 +111,6 @@ footer {
       .tel {
         gap: var(--space-xl);
         margin-bottom: var(--space-10xl);
-        .contact-info {
-          .phone-number {
-            font-size: var(--font-size-3xl);
-          }
-        }
       }
     }
     .navigation {
@@ -156,11 +128,6 @@ footer {
       }
       .tel {
         margin-bottom: 5rem;
-        .contact-info {
-          .business-hours {
-            font-size: 0.8125rem;
-          }
-        }
       }
     }
     .navigation {

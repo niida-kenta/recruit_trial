@@ -1,14 +1,17 @@
 ---
 import { businessHours, phoneNumber } from '@root/project.config';
 
+import '@/styles/components/contact-info.css';
+
 interface Props {
+  placement: 'footer' | 'hamburger' | 'header';
   label?: string;
 }
 
-const { label } = Astro.props;
+const { placement, label } = Astro.props;
 ---
 
-<div class="contact-info">
+<div class:list={['contact-info', placement && `contact-info--${placement}`]}>
   {
     label ? (
       <div class="tel">
