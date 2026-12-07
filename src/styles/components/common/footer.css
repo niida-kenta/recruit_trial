@@ -84,11 +84,13 @@ footer {
         img {
           width: auto;
         }
-        .phone-number {
-          font-size: var(--font-size-xxl);
-        }
-        .business-hours {
-          font-size: var(--font-size-xs);
+        .contact-info {
+          .phone-number {
+            font-size: var(--font-size-xxl);
+          }
+          .business-hours {
+            font-size: var(--font-size-xs);
+          }
         }
       }
     }
@@ -132,8 +134,10 @@ footer {
       .tel {
         gap: var(--space-xl);
         margin-bottom: var(--space-10xl);
-        .phone-number {
-          font-size: var(--font-size-3xl);
+        .contact-info {
+          .phone-number {
+            font-size: var(--font-size-3xl);
+          }
         }
       }
     }
@@ -152,8 +156,10 @@ footer {
       }
       .tel {
         margin-bottom: 5rem;
-        .business-hours {
-          font-size: 0.8125rem;
+        .contact-info {
+          .business-hours {
+            font-size: 0.8125rem;
+          }
         }
       }
     }
