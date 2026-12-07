@@ -54,6 +54,7 @@
   }
   .business-hours {
     font-size: var(--font-size-xxs);
+    letter-spacing: 2.5%;
   }
 
   @media (min-width: theme(--breakpoint-md)) {
@@ -61,7 +62,7 @@
       font-size: var(--font-size-xxl);
     }
     .business-hours {
-      font-size: var(--font-size-xs);
+      font-size: 0.8125rem;
     }
   }
 

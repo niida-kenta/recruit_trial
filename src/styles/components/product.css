@@ -43,7 +43,7 @@
         margin-bottom: 1.25rem;
       }
       .desc {
-        font-size: var(--font-size-xs);
+        font-size: 0.8125rem;
         line-height: 2;
         letter-spacing: 2.5%;
       }
