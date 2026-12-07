@@ -89,7 +89,7 @@
     display: grid;
     grid-template:
       'intro      stuck' auto
-      'light_gray stuck' auto
+      'light-gray stuck' auto
       'completions completions' auto
       / minmax(0, 1fr) minmax(0, 1fr);
     position: relative;
@@ -123,8 +123,8 @@
         }
       }
     }
-    .text-wrapper--light_gray {
-      grid-area: light_gray;
+    .text-wrapper--light-gray {
+      grid-area: light-gray;
       padding: var(--space-6xl) var(--space-9xl) var(--space-6xl) var(--space-8xl);
       .lead {
         font-size: var(--font-size-lg);
@@ -200,7 +200,7 @@
         }
       }
     }
-    .text-wrapper--light_gray {
+    .text-wrapper--light-gray {
       padding: var(--space-11xl) var(--space-11xl) var(--space-11xl) var(--space-10xl);
       .lead {
         font-size: var(--font-size-xl);
@@ -256,7 +256,7 @@
         }
       }
     }
-    .text-wrapper--light_gray {
+    .text-wrapper--light-gray {
       padding: var(--space-11xl) var(--space-13xl) var(--space-12xl) var(--space-11xl);
       .lead {
         margin-bottom: var(--space-4xl);
@@ -293,7 +293,7 @@
     .about-intro {
       padding: var(--space-12xl) 8rem var(--space-12xl) calc(var(--space-13xl) + var(--outer-half));
     }
-    .text-wrapper--light_gray {
+    .text-wrapper--light-gray {
       padding: var(--space-12xl) var(--space-14xl) var(--space-12xl)
         calc(var(--space-12xl) + var(--outer-half));
       .lead {

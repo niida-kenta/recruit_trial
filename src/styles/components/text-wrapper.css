@@ -18,7 +18,7 @@
       line-height: 2;
       letter-spacing: 2.5%;
     }
-    &.text-wrapper--light_gray {
+    &.text-wrapper--light-gray {
       background-color: var(--light-gray);
       padding: var(--space-7xl) var(--space-lg) var(--space-8xl);
       .lead {
@@ -35,7 +35,7 @@
         margin-bottom: var(--space-lg);
       }
     }
-    &.text-wrapper--dark_gray {
+    &.text-wrapper--dark-gray {
       .lead,
       .text {
         color: var(--white);
