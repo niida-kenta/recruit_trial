@@ -53,7 +53,7 @@
   }
 
   @media (min-width: theme(--breakpoint-md)) {
-    margin-left: calc(52px + var(--space-xl)); /* img size + gap */
+    margin-left: calc(52px + var(--space-xl)); /* svg size + gap */
     .business-hours {
       font-size: 0.8125rem;
       text-align: start;

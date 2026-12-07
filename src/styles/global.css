@@ -30,15 +30,15 @@
     --light-gray: #f5f5f5;
     --dark-gray: #222222;
 
-    --font-size-xxs: 10px;
-    --font-size-xs: 12px;
-    --font-size-sm: 14px;
-    --font-size-md: 16px;
-    --font-size-lg: 18px;
-    --font-size-xl: 24px;
-    --font-size-xxl: 32px;
+    --font-size-xxs: 0.625rem; /* 10px */
+    --font-size-xs: 0.75rem; /* 12px */
+    --font-size-sm: 0.875rem; /* 14px */
+    --font-size-md: 1rem; /* 16px */
+    --font-size-lg: 1.125rem; /* 18px */
+    --font-size-xl: 1.5rem; /* 24px */
+    --font-size-xxl: 2rem; /* 32px */
 
-    /* font-size 追加(Figmaにないxxl(2xl)より上) */
+    /* font-size 追加 (Figmaにないxxl(2xl)より上) */
     --font-size-3xl: 2.25rem; /* 36px */
     --font-size-4xl: 2.625rem; /* 42px */
     --font-size-5xl: 3rem; /* 48px */
@@ -66,7 +66,7 @@
     --space-13xl: 8.5rem; /* 136px */
     --space-14xl: 9.25rem; /* 148px */
 
-    --scrollbar-width: 0.9375rem; /* 15px */
+    --scrollbar-width: 15px;
 
     /* z-index */
     --z-menu: 9;
@@ -147,7 +147,6 @@ body {
   .pc-only {
     display: none;
   }
-  /* まとめたいがdivとして存在するとstyleが崩れる→contents; */
   .sp-only-wrapper {
     display: contents;
   }
@@ -159,7 +158,6 @@ body {
     .pc-only {
       display: block;
     }
-    /* まとめたいがdivとして存在するとstyleが崩れる→contents; */
     .pc-only-wrapper {
       display: contents;
     }
