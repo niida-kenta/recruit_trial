@@ -75,15 +75,6 @@
   }
 }
 
-@media (min-width: theme(--breakpoint-sm)) {
-  #about .sp-only {
-    display: none;
-  }
-  #about .pc-only {
-    display: block;
-  }
-}
-
 @media (min-width: theme(--breakpoint-md)) {
   #about {
     display: grid;

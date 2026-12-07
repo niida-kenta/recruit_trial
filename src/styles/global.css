@@ -153,8 +153,7 @@ body {
   }
 
   @media (min-width: theme(--breakpoint-md)) {
-    .sp-only-wrapper,
-    .sp-only {
+    .sp-only-wrapper {
       display: none;
     }
     .pc-only {
