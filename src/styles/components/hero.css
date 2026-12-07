@@ -16,14 +16,6 @@
     .alo-graphic {
       margin: -2rem 0 2.25rem;
     }
-    .text-wrapper {
-      .lead {
-        margin-bottom: 1.25rem;
-      }
-      .deco {
-        margin-bottom: 1.75rem;
-      }
-    }
   }
 }
 
@@ -59,21 +51,6 @@
       .alo-graphic {
         margin: 0 0 var(--space-6xl) 0;
       }
-      .text-wrapper {
-        .lead {
-          font-size: var(--font-size-xl);
-          margin-bottom: var(--space-lg);
-        }
-        .deco {
-          font-size: var(--font-size-xs);
-          margin-bottom: var(--space-5xl);
-        }
-        .text {
-          max-width: 27.5625rem;
-          font-size: var(--font-size-sm);
-          font-weight: 700;
-        }
-      }
     }
     .scroll-down {
       position: absolute;
@@ -96,18 +73,6 @@
       .alo-graphic {
         margin: 0 0 var(--space-7xl) 0;
       }
-      .text-wrapper {
-        .lead {
-          font-size: var(--font-size-xxl);
-        }
-        .deco {
-          font-size: var(--font-size-md);
-          margin-bottom: var(--space-6xl);
-        }
-        .text {
-          font-size: var(--font-size-md);
-        }
-      }
     }
   }
 }
@@ -120,15 +85,6 @@
       }
       .alo-graphic {
         margin: 0 0 var(--space-8xl) 0;
-      }
-      .text-wrapper {
-        .lead {
-          font-size: var(--font-size-3xl);
-        }
-        .deco {
-          font-size: var(--font-size-lg);
-          margin-bottom: var(--space-7xl);
-        }
       }
     }
   }
@@ -151,14 +107,6 @@
       }
       .alo-graphic {
         margin: 0 0 var(--space-9xl) 0;
-      }
-      .text-wrapper {
-        .lead {
-          font-size: 2.375rem;
-        }
-        .deco {
-          margin-bottom: var(--space-8xl);
-        }
       }
     }
   }
