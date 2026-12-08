@@ -1,0 +1,74 @@
+---
+import product1Pc from '@/images/product-1-pc.jpg';
+import product1Sp from '@/images/product-1-sp.jpg';
+import product2Pc from '@/images/product-2-pc.jpg';
+import product2Sp from '@/images/product-2-sp.jpg';
+import product3Pc from '@/images/product-3-pc.jpg';
+import product3Sp from '@/images/product-3-sp.jpg';
+import product4Pc from '@/images/product-4-pc.jpg';
+import product4Sp from '@/images/product-4-sp.jpg';
+import '@/styles/components/product.css';
+
+import CustomImage from './ui/CustomImage.astro';
+
+const products = [
+  {
+    sp: product1Sp,
+    pc: product1Pc,
+    alt: '大きな角窓のある白い外壁と、木張りの棟を組み合わせた住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product2Sp,
+    pc: product2Pc,
+    alt: '木張りの上階とコンクリートのガレージがある、明かりの灯る住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product3Sp,
+    pc: product3Pc,
+    alt: '夕暮れの木立に囲まれ、窓と庭の照明が灯る木造風の住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+  {
+    sp: product4Sp,
+    pc: product4Pc,
+    alt: '海の近くに建つ、平らな大屋根とガレージのある住宅',
+    name: 'この文章はダミーです。',
+    desc: 'この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。',
+  },
+];
+---
+
+<section id="product">
+  <div class="product-intro">
+    <h2>PRODUCT</h2>
+    <h3>PRODUCT INFORMATION</h3>
+    <div class="text-wrapper text-wrapper--primary">
+      <p class="lead">この文章はダミーです。</p>
+      <p class="text">
+        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+      </p>
+    </div>
+  </div>
+  <div class="product-list">
+    {
+      products.map((product) => (
+        <div class="product-card">
+          <CustomImage
+            alt={product.alt}
+            desktopImgUrl={product.pc}
+            desktopWidth={1140}
+            mobileImgUrl={product.sp}
+            mobileWidth={570}
+          />
+          <p class="name">{product.name}</p>
+          <p class="desc">{product.desc}</p>
+        </div>
+      ))
+    }
+  </div>
+</section>

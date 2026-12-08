@@ -1,0 +1,65 @@
+---
+import { siteName } from '@root/project.config';
+
+import mailIconCircle from '@/images/mail-icon-circle.svg';
+import phoneIconCircle from '@/images/phone-icon-circle.svg';
+import '@/styles/components/ui/hamburger-menu.css';
+
+import ContactInfo from './ContactInfo.astro';
+import CustomImage from './CustomImage.astro';
+import InquiryButton from './InquiryButton.astro';
+---
+
+<nav
+  class="hamburger-menu"
+  data-menu
+  id="global-menu"
+>
+  <div class="menu-wrapper">
+    <div class="menu-header">
+      <p class="site-name">{siteName}</p>
+    </div>
+    <div class="menu-content">
+      <nav class="nav-link">
+        <ul>
+          <li><a href="#about">ALOについて</a></li>
+          <li><a href="#">ALOの強み</a></li>
+          <li><a href="#product">ALOの商品紹介</a></li>
+          <li><a href="#">ご加盟までの流れ</a></li>
+          <li><a href="#">よくあるご質問</a></li>
+        </ul>
+      </nav>
+      <div class="mail-wrapper">
+        <div class="flex-wrapper">
+          <CustomImage
+            alt=""
+            desktopImgUrl={mailIconCircle}
+            desktopWidth={52}
+            mobileImgUrl={mailIconCircle}
+            mobileWidth={36}
+          />
+          <p class="inquiry-label">メールでのお問い合わせ</p>
+        </div>
+        <InquiryButton />
+      </div>
+      <div class="tel-wrapper">
+        <div class="flex-wrapper">
+          <CustomImage
+            alt=""
+            desktopImgUrl={phoneIconCircle}
+            desktopWidth={52}
+            mobileImgUrl={phoneIconCircle}
+            mobileWidth={36}
+          />
+          <p class="inquiry-label">お電話でのお問い合わせ</p>
+        </div>
+        <ContactInfo placement="hamburger" />
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  import { initHamburgerMenu } from '@/modules/hamburger-menu';
+  initHamburgerMenu();
+</script>

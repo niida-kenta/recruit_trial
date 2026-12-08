@@ -1,0 +1,27 @@
+@reference "@/styles/global.css";
+
+.inquiry-button {
+  font-weight: 700;
+  font-size: 0.875rem;
+  border: 1px solid var(--white);
+  width: 12.5rem;
+  height: 3rem;
+  margin-left: var(--space-3xl);
+}
+
+.inquiry-button--header {
+  @media (min-width: theme(--breakpoint-md)) {
+    /* width: 10rem;
+    height: 2.5rem;
+    font-size: var(--font-size-xs); */
+    display: none;
+  }
+  @media (min-width: theme(--breakpoint-lg)) {
+    width: 12.5rem;
+    height: 3rem;
+    font-size: 0.875rem;
+  }
+  @media (min-width: theme(--breakpoint-xl)) {
+    display: block;
+  }
+}

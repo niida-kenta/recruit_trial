@@ -1,0 +1,226 @@
+@reference "@/styles/global.css";
+
+#about {
+  container-type: inline-size;
+  /* imgと.graphのテキストの左端を同じ変数 */
+  --graph-text-offset: min(50cqi - 600px, 7.5rem);
+  .about-intro {
+    padding: 4rem var(--padding-lr) 4.5rem;
+    h2 {
+      margin-bottom: 0.5rem;
+    }
+    h3 {
+      margin-bottom: 3.25rem;
+      color: rgb(from var(--primary) r g b / 50%);
+      position: relative;
+      &::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: calc(-1 * var(--padding-lr) - (var(--before-width) / 2));
+        width: var(--before-width);
+        height: 1px;
+        background: var(--primary);
+      }
+    }
+  }
+  .stuck {
+    background-color: var(--primary);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    padding: 3.5rem 1.25rem 3.75rem;
+    img {
+      width: 100%;
+      max-width: 570px;
+      justify-self: center;
+      align-self: center;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      color: var(--white);
+      margin-bottom: 0.25rem;
+    }
+    h3 {
+      --margin-bottom: 1.75rem;
+      color: var(--white);
+      margin-bottom: var(--margin-bottom);
+      position: relative;
+      &::after {
+        content: '';
+        position: absolute;
+        top: calc(100% + var(--margin-bottom));
+        left: 0;
+        width: 2.5rem;
+        height: 1px;
+        background: currentColor;
+      }
+    }
+  }
+  .interior {
+    width: 100%;
+  }
+  .completions {
+    padding: 3rem 1.25rem 4.5rem;
+    display: grid;
+    place-items: center;
+    .graph {
+      img {
+        margin-bottom: 3.75rem;
+      }
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-md)) {
+  #about {
+    display: grid;
+    grid-template:
+      'intro      stuck' auto
+      'light-gray stuck' auto
+      'completions completions' auto
+      / minmax(0, 1fr) minmax(0, 1fr);
+    position: relative;
+    --interior-size: min(50cqi - var(--space-6xl), 600px);
+    --interior-overhang: calc(4rem * 0.8);
+    .about-intro {
+      grid-area: intro;
+      padding: var(--space-6xl) var(--space-8xl) var(--space-9xl) var(--space-9xl);
+      h2 {
+        font-size: var(--font-size-5xl);
+        margin-bottom: var(--space-xs);
+      }
+      h3 {
+        margin-bottom: var(--space-5xl);
+        .no-break {
+          display: inline-block;
+        }
+        &::before {
+          top: 0.5lh;
+          left: calc(-1 * (var(--before-width) + 1.25rem));
+        }
+      }
+    }
+    .stuck {
+      grid-area: stuck;
+      padding: var(--space-11xl) var(--space-8xl) 0 var(--space-8xl);
+      padding-bottom: calc(var(--interior-size) - var(--interior-overhang) + var(--space-5xl));
+      img {
+        margin-bottom: var(--space-xxl);
+      }
+      .stuck-text-wrapper {
+        padding-left: var(--space-xl);
+        margin-bottom: var(--space-xl);
+        h2 {
+          font-size: var(--font-size-4xl);
+          margin-bottom: var(--space-xs);
+        }
+      }
+    }
+    .interior {
+      grid-area: stuck;
+      width: var(--interior-size);
+      position: absolute;
+      right: 0;
+      bottom: calc(-1 * var(--interior-overhang));
+    }
+    .completions {
+      grid-area: completions;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding: var(--space-10xl) var(--space-8xl) var(--space-11xl);
+      .graph {
+        img {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-lg)) {
+  #about {
+    .about-intro {
+      padding: var(--space-11xl) var(--space-10xl) var(--space-11xl) var(--space-11xl);
+      h2 {
+        margin-bottom: var(--space-sm);
+      }
+      h3 {
+        margin-bottom: var(--space-10xl);
+      }
+    }
+    .stuck {
+      padding: var(--space-11xl) var(--space-10xl) 0 var(--space-10xl);
+      padding-bottom: calc(var(--interior-size) - var(--interior-overhang) + var(--space-5xl));
+      img {
+        margin-bottom: var(--space-3xl);
+      }
+      .stuck-text-wrapper {
+        padding-left: var(--space-4xl);
+        margin-bottom: var(--space-5xl);
+        h2 {
+          font-size: var(--font-size-5xl);
+        }
+      }
+    }
+    .completions {
+      padding: var(--space-11xl) var(--space-10xl) var(--space-12xl);
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-xl)) {
+  #about {
+    .about-intro {
+      padding: var(--space-12xl);
+      h2 {
+        font-size: var(--font-size-6xl);
+      }
+      h3 {
+        margin-bottom: var(--space-11xl);
+      }
+    }
+    .stuck {
+      padding: var(--space-12xl) var(--space-11xl) 0 var(--space-11xl);
+      padding-bottom: calc(var(--interior-size) - var(--interior-overhang) + var(--space-5xl));
+      img {
+        margin-bottom: var(--space-4xl);
+      }
+      .stuck-text-wrapper {
+        padding-left: var(--space-7xl);
+        margin-bottom: var(--space-8xl);
+        h2 {
+          margin-bottom: var(--space-sm);
+        }
+      }
+    }
+    .completions {
+      padding: var(--space-12xl) var(--space-11xl) var(--space-13xl);
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-2xl)) {
+  #about {
+    .about-intro {
+      padding: var(--space-12xl) 8rem var(--space-12xl) calc(var(--space-13xl) + var(--outer-half));
+    }
+    .stuck {
+      padding: 8.75rem calc(var(--space-12xl) + var(--outer-half)) 0 var(--space-12xl);
+      img {
+        margin-bottom: var(--space-5xl);
+      }
+      .stuck-text-wrapper {
+        padding-left: var(--space-8xl);
+        margin-bottom: 4.25rem;
+      }
+    }
+    .interior {
+      right: unset;
+      left: var(--graph-text-offset);
+      bottom: -7rem;
+    }
+    .completions {
+      padding: 7.75rem var(--space-12xl) var(--space-14xl);
+    }
+  }
+}

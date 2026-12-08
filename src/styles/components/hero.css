@@ -1,0 +1,113 @@
+@reference "@/styles/global.css";
+
+#hero {
+  background-color: var(--dark-gray);
+  padding-top: var(--header-height);
+  .hero-image {
+    width: 100%;
+  }
+  .alo {
+    color: var(--white);
+    padding: 0 1.25rem 6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    .alo-graphic {
+      margin: -2rem 0 2.25rem;
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-md)) {
+  #hero {
+    position: relative;
+    padding-top: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    container-type: inline-size;
+    .hero-image {
+      max-width: none;
+      /* PC（1440）での画像の幅 1000px と同じ比率 */
+      width: calc(100cqi * 1000 / 1440);
+      height: 100%;
+      object-fit: cover;
+    }
+    .alo {
+      width: 100%;
+      background: rgba(from var(--black) r g b / 50%);
+      display: grid;
+      align-content: center;
+      padding-top: var(--header-height);
+      .site-name {
+        font-family: var(--font-noto-sans-jp);
+        font-weight: 300;
+        font-size: var(--font-size-lg);
+        line-height: 1.25;
+        letter-spacing: 10%;
+        margin-bottom: var(--space-xl);
+        height: max-content;
+      }
+      .alo-graphic {
+        margin: 0 0 var(--space-6xl) 0;
+      }
+    }
+    .scroll-down {
+      position: absolute;
+      bottom: 4rem;
+      right: 9.5rem;
+      color: var(--white);
+      font-size: 0.6875rem;
+      font-weight: 300;
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-lg)) {
+  #hero {
+    .alo {
+      .site-name {
+        font-size: 1.625rem;
+        margin-bottom: var(--space-5xl);
+      }
+      .alo-graphic {
+        margin: 0 0 var(--space-7xl) 0;
+      }
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-xl)) {
+  #hero {
+    .alo {
+      .site-name {
+        margin-bottom: var(--space-7xl);
+      }
+      .alo-graphic {
+        margin: 0 0 var(--space-8xl) 0;
+      }
+    }
+  }
+}
+
+@media (min-width: theme(--breakpoint-2xl)) {
+  #hero {
+    container-type: inline-size;
+    .hero-image {
+      max-width: none;
+      /* 画面の半分 + 画像と重なっている部分 */
+      width: calc(50cqi + 280px);
+      aspect-ratio: 1 / 1;
+    }
+    .alo {
+      align-content: start;
+      padding-top: calc(var(--header-height) + 145.75px);
+      .site-name {
+        margin-bottom: var(--space-9xl);
+      }
+      .alo-graphic {
+        margin: 0 0 var(--space-9xl) 0;
+      }
+    }
+  }
+}

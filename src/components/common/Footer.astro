@@ -1,0 +1,40 @@
+---
+import ContactInfo from '@/components/ui/ContactInfo.astro';
+import CustomImage from '@/components/ui/CustomImage.astro';
+import chevronUp from '@/images/chevron-up.svg';
+import phoneIconCircle from '@/images/phone-icon-circle.svg';
+import '@/styles/components/common/footer.css';
+---
+
+<footer>
+  <div class="inquiry">
+    <p class="inquiry-text">お電話でのお問い合わせはこちら</p>
+    <div class="tel">
+      <CustomImage
+        alt=""
+        desktopImgUrl={phoneIconCircle}
+        desktopWidth={60}
+        mobileImgUrl={phoneIconCircle}
+        mobileWidth={52}
+      />
+      <ContactInfo placement="footer" />
+    </div>
+    <a
+      class="link-to-page-top"
+      href="#"
+    >
+      <CustomImage
+        alt=""
+        mobileImgUrl={chevronUp}
+      />
+      <span>PAGE TOP</span>
+    </a>
+  </div>
+  <nav class="navigation">
+    <ul>
+      <li><a href="#">企業案内</a></li>
+      <li><a href="#">企業案内</a></li>
+    </ul>
+    <small class="copyright">&copy;&nbsp;COMPANY</small>
+  </nav>
+</footer>

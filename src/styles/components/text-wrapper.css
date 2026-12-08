@@ -1,0 +1,220 @@
+@reference "@/styles/global.css";
+@layer theme, base, components, utilities, app;
+
+@layer components {
+  .text-wrapper {
+    font-family: var(--font-noto-sans-jp);
+    .lead {
+      color: var(--primary);
+      font-size: var(--font-size-xl);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 2.5%;
+      margin-bottom: var(--space-3xl);
+    }
+    .lead--graph {
+      margin-bottom: var(--space-xxl);
+    }
+    .text {
+      color: var(--text);
+      font-size: var(--font-size-md);
+      line-height: 2;
+      letter-spacing: 2.5%;
+    }
+
+    &.text-wrapper--dark-gray {
+      .lead,
+      .text {
+        color: var(--white);
+      }
+      .lead {
+        font-size: 1.5625rem;
+        line-height: 1;
+        letter-spacing: 14%;
+        margin-bottom: var(--space-lg);
+      }
+      .deco {
+        font-family: var(--font-lato);
+        font-weight: 300;
+        font-size: var(--font-size-xs);
+        line-height: 1;
+        letter-spacing: 21.5%;
+        margin-bottom: var(--space-xxl);
+      }
+      .text {
+        font-size: var(--font-size-sm);
+      }
+    }
+    &.text-wrapper--light-gray {
+      background-color: var(--light-gray);
+      padding: var(--space-7xl) var(--space-lg) var(--space-8xl);
+      .lead {
+        margin-bottom: var(--space-lg);
+      }
+    }
+    &.text-wrapper--primary {
+      .lead,
+      .text {
+        color: var(--white);
+      }
+      .lead {
+        font-size: 1.3125rem;
+        margin-bottom: var(--space-lg);
+      }
+    }
+
+    @media (min-width: theme(--breakpoint-md)) {
+      &.text-wrapper--dark-gray {
+        .lead {
+          font-size: var(--font-size-xl);
+          margin-bottom: var(--space-lg);
+        }
+        .deco {
+          font-size: var(--font-size-xs);
+          margin-bottom: var(--space-5xl);
+        }
+        .text {
+          max-width: 27.5625rem;
+          font-size: var(--font-size-sm);
+          font-weight: 700;
+        }
+      }
+      &.text-wrapper--white {
+        .lead {
+          font-size: var(--font-size-lg);
+          font-weight: 500;
+          margin-bottom: var(--space-xl);
+        }
+        .text {
+          font-size: var(--font-size-sm);
+        }
+      }
+      &.text-wrapper--light-gray {
+        grid-area: light-gray;
+        padding: var(--space-6xl) var(--space-9xl) var(--space-6xl) var(--space-8xl);
+        .lead {
+          font-size: var(--font-size-lg);
+          margin-bottom: var(--space-xxl);
+        }
+        .text {
+          font-size: var(--font-size-sm);
+        }
+      }
+      &.text-wrapper--white.text-wrapper--graph {
+        margin-left: var(--space-6xl);
+        .lead.lead--graph {
+          font-size: var(--font-size-lg);
+          margin-bottom: var(--space-3xl);
+        }
+        .text {
+          font-size: var(--font-size-sm);
+        }
+      }
+      &.text-wrapper--primary {
+        .lead {
+          font-size: var(--font-size-xl);
+          margin-bottom: var(--space-lg);
+        }
+      }
+    }
+
+    @media (min-width: theme(--breakpoint-lg)) {
+      &.text-wrapper--dark-gray {
+        .lead {
+          font-size: var(--font-size-xxl);
+        }
+        .deco {
+          font-size: var(--font-size-md);
+          margin-bottom: var(--space-6xl);
+        }
+        .text {
+          font-size: var(--font-size-md);
+        }
+      }
+      &.text-wrapper--white {
+        .lead {
+          font-size: var(--font-size-xxl);
+          margin-bottom: var(--space-4xl);
+        }
+        .text {
+          font-size: var(--font-size-md);
+        }
+      }
+      &.text-wrapper--light-gray {
+        padding: var(--space-11xl) var(--space-11xl) var(--space-11xl) var(--space-10xl);
+        .lead {
+          font-size: var(--font-size-xl);
+          margin-bottom: var(--space-3xl);
+        }
+        .text {
+          font-size: var(--font-size-md);
+        }
+      }
+      &.text-wrapper--white.text-wrapper--graph {
+        margin-left: var(--space-10xl);
+        .lead.lead--graph {
+          font-size: var(--font-size-xl);
+          margin-bottom: var(--space-4xl);
+        }
+        .text {
+          font-size: var(--font-size-md);
+        }
+      }
+      &.text-wrapper--primary {
+        .lead {
+          margin-bottom: var(--space-xl);
+        }
+      }
+    }
+
+    @media (min-width: theme(--breakpoint-xl)) {
+      &.text-wrapper--dark-gray {
+        .lead {
+          font-size: var(--font-size-3xl);
+        }
+        .deco {
+          font-size: var(--font-size-lg);
+          margin-bottom: var(--space-7xl);
+        }
+      }
+      &.text-wrapper--white {
+        .lead {
+          margin-bottom: var(--space-5xl);
+        }
+      }
+      &.text-wrapper--light-gray {
+        padding: var(--space-11xl) var(--space-13xl) var(--space-12xl) var(--space-11xl);
+        .lead {
+          margin-bottom: var(--space-4xl);
+        }
+      }
+      &.text-wrapper--white.text-wrapper--graph {
+        margin-left: var(--space-11xl);
+        .lead.lead--graph {
+          margin-bottom: var(--space-5xl);
+        }
+      }
+    }
+
+    @media (min-width: theme(--breakpoint-2xl)) {
+      &.text-wrapper-dark--gray {
+        .lead {
+          font-size: 2.375rem;
+        }
+        .deco {
+          margin-bottom: var(--space-8xl);
+        }
+      }
+      &.text-wrapper--light-gray {
+        padding: var(--space-12xl) var(--space-14xl) var(--space-12xl)
+          calc(var(--space-12xl) + var(--outer-half));
+        .lead {
+          margin-bottom: var(--space-5xl);
+        }
+      }
+      &.text-wrapper--white.text-wrapper--graph {
+        margin-left: var(--space-12xl);
+      }
+    }
+  }
+}

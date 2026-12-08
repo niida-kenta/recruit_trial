@@ -1,0 +1,31 @@
+---
+import { businessHours, phoneNumber } from '@root/project.config';
+
+import '@/styles/components/ui/contact-info.css';
+
+interface Props {
+  placement: 'footer' | 'hamburger' | 'header';
+  label?: string;
+}
+
+const { placement, label } = Astro.props;
+---
+
+<div class:list={['contact-info', placement && `contact-info--${placement}`]}>
+  {
+    label ? (
+      <div class="tel">
+        <span class="tel-text">{label}</span>
+        <address class="phone-number">{phoneNumber}</address>
+      </div>
+    ) : (
+      <address class="phone-number">{phoneNumber}</address>
+    )
+  }
+  <p class="business-hours">
+    <time datetime={businessHours.open}>{businessHours.open}</time>
+    ～
+    <time datetime={businessHours.close}>{businessHours.close}</time>
+    &nbsp;{businessHours.note}
+  </p>
+</div>

@@ -1,0 +1,48 @@
+---
+import { siteName } from '@root/project.config';
+
+import ContactInfo from '@/components/ui/ContactInfo.astro';
+import CustomImage from '@/components/ui/CustomImage.astro';
+import InquiryButton from '@/components/ui/InquiryButton.astro';
+import mailIcon from '@/images/mail-icon.svg';
+import phoneIcon from '@/images/phone-icon.svg';
+import '@/styles/components/common/header.css';
+---
+
+<header>
+  <h1>{siteName}</h1>
+  <div class="header-actions">
+    <div class="pc-only-wrapper">
+      <ContactInfo
+        label="TEL"
+        placement="header"
+      />
+      <InquiryButton placement="header" />
+    </div>
+    <div class="sp-only-wrapper">
+      <CustomImage
+        alt="お電話でのお問い合わせ"
+        mobileImgUrl={phoneIcon}
+      />
+      <CustomImage
+        alt="メールでのお問い合わせ"
+        mobileImgUrl={mailIcon}
+      />
+    </div>
+    <button
+      aria-controls="global-menu"
+      aria-expanded="false"
+      class="menu"
+      data-menu-open
+    >
+      <span class="menu-text">MENU</span>
+      <span
+        aria-hidden="true"
+        class="menu-lines"
+      >
+        <span class="line"></span>
+        <span class="line"></span>
+      </span>
+    </button>
+  </div>
+</header>

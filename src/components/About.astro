@@ -1,0 +1,72 @@
+---
+import graphPc from '@/images/graph-pc.svg';
+import graphSp from '@/images/graph-sp.svg';
+import interiorPc from '@/images/interior-pc.jpg';
+import interiorSp from '@/images/interior-sp.jpg';
+import stuckPc from '@/images/stuck-pc.svg';
+import stuckSp from '@/images/stuck-sp.svg';
+import '@/styles/components/about.css';
+
+import CustomImage from './ui/CustomImage.astro';
+---
+
+<section id="about">
+  <div class="about-intro">
+    <h2>ABOUT</h2>
+    <h3>ABOUT ALO <span class="no-break">[ ANIMAL LIBERATION ORCHESTRA ]</span></h3>
+    <div class="text-wrapper text-wrapper--white">
+      <p class="lead">
+        この文章はダミーです。 文字の大きさ、量、字間、 行間等を確認するために 入れています。
+      </p>
+      <p class="text">
+        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+      </p>
+    </div>
+  </div>
+  <div class="text-wrapper text-wrapper--light-gray">
+    <p class="lead">
+      この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+    </p>
+    <p class="text">
+      この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+    </p>
+  </div>
+  <div class="stuck">
+    <CustomImage
+      alt="3枚の板を、向きを交互に変えて積み重ねた構造図"
+      desktopImgUrl={stuckPc}
+      mobileImgUrl={stuckSp}
+    />
+    <div class="stuck-text-wrapper">
+      <h2>ALO</h2>
+      <h3>ANIMAL LIBERATION ORCHESTRA</h3>
+    </div>
+  </div>
+  <CustomImage
+    alt="庭を望む大きな窓のそばに、黄色いクッションを置いたアームチェアがあるリビング"
+    breakpoint={480}
+    className="interior"
+    desktopImgUrl={interiorPc}
+    desktopWidth={1200}
+    mobileImgUrl={interiorSp}
+    mobileWidth={750}
+  />
+  <div class="completions">
+    <div class="graph">
+      <CustomImage
+        alt="完工件数の推移を示すグラフ。2013年8件、2014年25件、2015年51件、2016年98件、2017年187件、2018年300件、2019年416件"
+        breakpoint={480}
+        desktopImgUrl={graphPc}
+        mobileImgUrl={graphSp}
+      />
+    </div>
+    <div class="text-wrapper text-wrapper--white text-wrapper--graph">
+      <p class="lead lead--graph">
+        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+      </p>
+      <p class="text">
+        この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。この文章はダミーです。文字の大きさ、量、字間、行間等を確認するために入れています。
+      </p>
+    </div>
+  </div>
+</section>
