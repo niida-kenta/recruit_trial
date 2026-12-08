@@ -8,12 +8,19 @@ import stuckSp from '@/images/stuck-sp.svg';
 import '@/styles/components/about.css';
 
 import CustomImage from './ui/CustomImage.astro';
+import SectionHeading from './ui/SectionHeading.astro';
 ---
 
 <section id="about">
   <div class="about-intro">
-    <h2>ABOUT</h2>
-    <h3>ABOUT ALO <span class="no-break">[ ANIMAL LIBERATION ORCHESTRA ]</span></h3>
+    <SectionHeading
+      color="primary"
+      title="ABOUT"
+    >
+      <Fragment slot="subtitle">
+        ABOUT ALO&nbsp;<span class="no-break">[ ANIMAL LIBERATION ORCHESTRA ]</span>
+      </Fragment>
+    </SectionHeading>
     <div class="text-wrapper text-wrapper--white">
       <p class="lead">
         この文章はダミーです。 文字の大きさ、量、字間、 行間等を確認するために 入れています。

@@ -79,10 +79,6 @@
     --header-height: 3.75rem;
     --product-padding-bottom: 8.25rem;
 
-    /* before, after装飾 計算用 */
-    --padding-lr: 1.25rem;
-    --before-width: 1.25rem;
-
     @media (min-width: theme(--breakpoint-md)) {
       --header-height: 6.25rem;
     }
@@ -123,14 +119,12 @@ body {
     }
   }
   h2 {
-    color: var(--primary);
     font-size: 2.625rem;
     font-weight: 500;
     line-height: 1.75;
     letter-spacing: 5%;
   }
   h3 {
-    color: var(--primary);
     font-size: var(--font-size-xs);
     line-height: 2;
     letter-spacing: 10%;

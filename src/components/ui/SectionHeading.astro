@@ -1,0 +1,17 @@
+---
+import '@/styles/components/ui/section-heading.css';
+
+interface Props {
+  color: 'primary' | 'white';
+  title: string;
+}
+
+const { color, title } = Astro.props;
+---
+
+<div class:list={['section-heading', `section-heading--${color}`]}>
+  <h2 class="section-heading__title">{title}</h2>
+  <h3 class="section-heading__subtitle">
+    <slot name="subtitle" />
+  </h3>
+</div>

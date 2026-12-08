@@ -1,0 +1,86 @@
+@reference "@/styles/global.css";
+
+.section-heading {
+  font-family: var(--font-lato);
+  padding-left: var(--space-sm);
+  margin-bottom: var(--space-7xl);
+
+  @media (min-width: theme(--breakpoint-md)) {
+    padding: 0;
+  }
+  @media (min-width: theme(--breakpoint-lg)) {
+    margin-bottom: var(--space-10xl);
+  }
+  @media (min-width: theme(--breakpoint-xl)) {
+    margin-bottom: var(--space-11xl);
+  }
+}
+
+.section-heading--primary {
+  color: var(--primary);
+  .section-heading__subtitle {
+    color: rgb(from var(--primary) r g b / 50%);
+    &::before {
+      background: var(--primary);
+    }
+  }
+}
+
+.section-heading--white {
+  color: var(--white);
+  .section-heading__subtitle {
+    color: rgb(from var(--white) r g b / 50%);
+    &::before {
+      background: var(--white);
+    }
+  }
+}
+
+.section-heading__title {
+  font-size: var(--font-size-4xl);
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 5%;
+  margin-bottom: var(--space-xxs);
+
+  @media (min-width: theme(--breakpoint-md)) {
+    font-size: var(--font-size-5xl);
+    margin-bottom: var(--space-xs);
+  }
+  @media (min-width: theme(--breakpoint-lg)) {
+    margin-bottom: var(--space-sm);
+  }
+  @media (min-width: theme(--breakpoint-xl)) {
+    font-size: var(--font-size-6xl);
+  }
+}
+
+.section-heading__subtitle {
+  /* before, after 装飾 計算用 */
+  --before-width: 1.25rem;
+  --space-to-before: 0.625rem;
+
+  font-size: var(--font-size-xs);
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: 10%;
+  position: relative;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0.5lh;
+    left: calc(-1 * (var(--before-width) + var(--space-sm) + var(--space-to-before)));
+    width: var(--before-width);
+    height: 1px;
+
+    @media (min-width: theme(--breakpoint-md)) {
+      --space-to-before: var(--space-lg);
+      left: calc(-1 * (var(--before-width) + var(--space-to-before)));
+    }
+  }
+  .no-break {
+    @media (min-width: theme(--breakpoint-md)) {
+      display: inline-block;
+    }
+  }
+}

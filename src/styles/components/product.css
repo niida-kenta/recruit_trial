@@ -4,24 +4,6 @@
   background-color: var(--primary);
   color: var(--white);
   padding: 4rem 1.25rem var(--product-padding-bottom);
-  .section-heading__title {
-    color: var(--white);
-    margin-bottom: 0.25rem;
-  }
-  .section-heading__subtitle {
-    color: rgb(from var(--white) r g b / 50%);
-    margin-bottom: 2rem;
-    position: relative;
-    &::before {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: calc(-1 * var(--padding-lr) - (var(--before-width) / 2));
-      width: var(--before-width);
-      height: 1px;
-      background: var(--white);
-    }
-  }
 }
 .product__list {
   display: grid;
@@ -53,15 +35,6 @@
 @media (min-width: theme(--breakpoint-md)) {
   .product__intro {
     padding: var(--space-11xl) var(--space-8xl) 17rem;
-    .section-heading__title {
-      font-size: var(--font-size-5xl);
-      margin-bottom: var(--space-xs);
-    }
-    .section-heading__subtitle {
-      &::before {
-        left: calc(-1 * (var(--before-width) + 1.25rem));
-      }
-    }
   }
   .product__list {
     display: grid;
@@ -85,10 +58,6 @@
 @media (min-width: theme(--breakpoint-xl)) {
   .product__intro {
     padding: var(--space-12xl) var(--space-11xl) 17rem;
-    .section-heading__title {
-      font-size: var(--font-size-6xl);
-      margin-bottom: var(--space-sm);
-    }
   }
   .product__list {
     gap: var(--space-8xl);

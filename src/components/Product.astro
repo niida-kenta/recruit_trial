@@ -10,6 +10,7 @@ import product4Sp from '@/images/product-4-sp.jpg';
 import '@/styles/components/product.css';
 
 import CustomImage from './ui/CustomImage.astro';
+import SectionHeading from './ui/SectionHeading.astro';
 
 const products = [
   {
@@ -45,10 +46,12 @@ const products = [
 
 <section id="product">
   <div class="product__intro">
-    <div class="section-heading section-heading--product">
-      <h2 class="section-heading__title">PRODUCT</h2>
-      <h3 class="section-heading__subtitle">PRODUCT INFORMATION</h3>
-    </div>
+    <SectionHeading
+      color="white"
+      title="PRODUCT"
+    >
+      <Fragment slot="subtitle">PRODUCT INFORMATION</Fragment>
+    </SectionHeading>
     <div class="desc desc--primary">
       <p class="desc__lead">この文章はダミーです。</p>
       <p class="desc__body">
