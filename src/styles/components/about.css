@@ -164,6 +164,7 @@
     .stuck {
       padding: 8.75rem calc(var(--space-12xl) + var(--outer-half)) 0 var(--space-12xl);
       img {
+        margin-left: -2.8125rem;
         margin-bottom: var(--space-5xl);
       }
       .stuck-text-wrapper {
